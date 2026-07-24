@@ -12,10 +12,11 @@ I build small tools to teach myself how markets, data, and code fit together. Ri
 
 ### Tech I'm learning
 
-Python, pandas, NumPy, Matplotlib, Git
+Python, pandas, NumPy, scikit-learn, Matplotlib, Git
 
 ### Projects worth a look
 
+- [hdb-fair-value](https://github.com/ZaahidT14/hdb-fair-value): my main project. An end-to-end pipeline that predicts a fair resale price for 3-room HDB flats from amenity proximity (schools, MRT/LRT, malls) to help young families spot undervalued flats. Built with Python and scikit-learn.
 - [PyQuant-Performance-Analytics](https://github.com/ZaahidT14/PyQuant-Performance-Analytics): a CLI tool that normalizes multi-currency transaction logs and benchmarks portfolio returns against the S&P 500.
 - [portfolio-analytics](https://github.com/ZaahidT14/portfolio-analytics): a Python engine for returns, risk, and factor analysis.
 
