@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Zaahid
 
-<!--
-**ZaahidT14/ZaahidT14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student learning software development, with a focus on Python and quantitative finance.
 
-Here are some ideas to get you started:
+I build small tools to teach myself how markets, data, and code fit together. Right now that means portfolio analytics, performance benchmarking, and turning messy financial data into something readable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm working on
+
+- Building Python tools for investment analysis and portfolio performance
+- Learning data analysis, financial modelling, and clean code practices
+- Turning course concepts into real, runnable projects
+
+### Tech I'm learning
+
+Python, pandas, NumPy, Matplotlib, Git
+
+### Projects worth a look
+
+- [PyQuant-Performance-Analytics](https://github.com/ZaahidT14/PyQuant-Performance-Analytics): a CLI tool that normalizes multi-currency transaction logs and benchmarks portfolio returns against the S&P 500.
+- [portfolio-analytics](https://github.com/ZaahidT14/portfolio-analytics): a Python engine for returns, risk, and factor analysis.
+
+Always learning. Open to feedback, collaboration, and new project ideas.
